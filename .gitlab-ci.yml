@@ -157,7 +157,7 @@ wasm:index:
 # is not created, scheduled, or given a token in this change (P1-05).
 renovate:
   stage: deps
-  image: renovate/renovate:44.249.3@sha256:68d74af05716df73410c5bd2dd8b3e6cbb0ebd21db1055d6d222e98a21d2d77a
+  image: renovate/renovate:45.32.5@sha256:96a5f517a981449ae2096c5c773056b333909859c26de77a5231af22511254ec
   timeout: 30 minutes
   resource_group: renovate
   interruptible: false

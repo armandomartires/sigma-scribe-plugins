@@ -2,7 +2,7 @@
 # Keep channel in sync with RUST_IMAGE and RUSTUP_TOOLCHAIN in .gitlab-ci.yml.
 # Must match the app repo's rust-toolchain.toml channel.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
 targets = [
     "wasm32-unknown-unknown",

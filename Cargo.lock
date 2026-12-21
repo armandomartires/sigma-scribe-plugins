@@ -26,7 +26,7 @@ dependencies = [
 [[package]]
 name = "sigma-plugin-api"
 version = "1.21.1"
-source = "git+https://gtlb.sigmareconpt.duckdns.org/sigmarecon/products/sigma-scribe/app.git?rev=ae4d7b6d0570c15b6e499f3b700c45918764596f#ae4d7b6d0570c15b6e499f3b700c45918764596f"
+source = "git+https://gtlb.sigmareconpt.duckdns.org/sigmarecon/products/sigma-scribe/app.git?rev=a918ab9f95b5fc9f56480eacc1ee9f8b45e22295#a918ab9f95b5fc9f56480eacc1ee9f8b45e22295"
 dependencies = [
  "unicode-segmentation",
 ]
